@@ -1,9 +1,9 @@
 """Verify complete coverage and traceability of the supplied threat catalog."""
 
-from collections import Counter
 import csv
-from pathlib import Path
 import re
+from collections import Counter
+from pathlib import Path
 
 
 def require(condition, message):

@@ -38,7 +38,7 @@
 
 **Mechanism and where.** A detector window changes the support of a reconstructed Mellin transform. A sharp boundary or mismatched conventions can turn an otherwise consistent soft-mode relation into an apparent Ward-identity failure. Work at the level of simulated asymptotically flat scattering and calibrated records with declared limits. Future null infinity in this formalism is a boundary of an asymptotically flat model, rather than an exterior source location in our expanding universe. **Conditional severity:** S1.
 
-**Model and inputs.** Store a stated Mellin convention, such as M[f](Δ)=∫₀∞x^(Δ−1)f(x)dx with dimensionless x=ω/ωref and specified strip. Record lower and upper cuts a,b. The exact proxy uses f(x)=x² and Δ=1 on [0,1]. Integration by parts gives ∫xf′=[xf]−∫f. An independent direct integral returns 2/3. The missing surface term yields a unit error under this convention.
+**Model and inputs.** Store a stated Mellin convention, such as `M[f](Δ)=∫₀∞x^(Δ−1)f(x)dx` with dimensionless x=ω/ωref and specified strip. Record lower and upper cuts a,b. The exact proxy uses f(x)=x² and Δ=1 on [0,1]. Integration by parts gives ∫xf′=[xf]−∫f. An independent direct integral returns 2/3. The missing surface term yields a unit error under this convention.
 
 **Detect and falsify.** Restore the analytically derived surface term, then repeat with multiple cuts and a separate quadrature or analytic basis. If the corrected residual vanishes inside the measured error budget or follows the window, reject a physical symmetry-breaking attribution. A nonzero residual alone does not imply incoming gravitational stress.
 

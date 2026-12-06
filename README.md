@@ -106,3 +106,18 @@ The first ask is a 20-minute review or one written objection. Open an issue when
 - [Algebraic quantization from the null cone](https://arxiv.org/abs/2611.34924)
 - [Integrated information theory 4.0](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1011465)
 - [Adversarial evaluation of consciousness theories](https://www.nature.com/articles/s41586-025-08888-1)
+
+## License
+
+Rdim's software and tooling are released under the [Apache License 2.0](LICENSE). Original research documentation, illustrations, and synthetic benchmark results are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) where contributors hold applicable rights. See [license scope and attribution](LICENSES/README.md).
+
+## Daily checks
+
+The [lint and integrity workflow](.github/workflows/lint.yml) runs daily at 16:23 UTC, on pull requests and pushes to main, and by manual dispatch. It checks Python lint, relative Markdown file and image links, source-catalog integrity, and exact reproducibility of both benchmark outputs.
+
+Run the same checks from a Git checkout with Python 3.10 or newer and GNU Make:
+
+```sh
+python3 -m pip install -r requirements-dev.txt
+make lint
+```
