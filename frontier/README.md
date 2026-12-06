@@ -2,6 +2,7 @@
 
 Rdim studies ten ways a higher-dimensional hypothesis could generate a real signature, imitate one through an analysis artifact, or outrun recoverability. The register pairs every mechanism with a recovery operation, a location and observable, a rival cause, and a stop condition. New concepts here are original combinations for this program. A claim of worldwide priority would require a systematic review.
 
+- [Complete source catalog](source-catalog/README.md) — from the original 7+3D sets through all later tiers.
 - [Ten paired threat and recovery specifications](SPECIFICATIONS.md)
 - [Zayin interfaces, coordinates, and acceptance gates](DIAGNOSTICS.md)
 - [Likelihood, lead time, and the ten questions reviewers should ask](QUESTIONS_AND_RISK.md)

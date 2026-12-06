@@ -1,0 +1,281 @@
+id,kind,name,source_pages,historical_label,pair_id,family,empirical_occurrence_probability,chapter
+T00-01,threat,Brane-Fold Shear,1,,,,,00-foundation.md
+T00-02,threat,Compactification Drift,1,,,,,00-foundation.md
+T00-03,threat,Horizon-Edge Slip,1,,,,,00-foundation.md
+T00-04,threat,Phase-Vacuum Bubble,1,,,,,00-foundation.md
+T00-05,threat,Non-Local Causality Spike,1,,,,,00-foundation.md
+T00-06,threat,Topological Knot Leak,1,,,,,00-foundation.md
+T00-07,threat,Coupling Constant Flicker,1,,,,,00-foundation.md
+T00-08,threat,Metric Tearing,2,,,,,00-foundation.md
+T00-09,threat,Entanglement Decoherence Wave,2,,,,,00-foundation.md
+T00-10,threat,Boundary Backwash,2,,,,,00-foundation.md
+R00-01,recovery,Metric Smoothing,2,,,,,00-foundation.md
+R00-02,recovery,Brane Re-Tethering,2,,,,,00-foundation.md
+R00-03,recovery,Vacuum Re-Seeding,2,,,,,00-foundation.md
+R00-04,recovery,Harmonic Phase-Lock,2,,,,,00-foundation.md
+R00-05,recovery,Topological Unknotting,2,,,,,00-foundation.md
+R00-06,recovery,Coupling Stabilization,2,,,,,00-foundation.md
+R00-07,recovery,Causal Buffer Zones,2,,,,,00-foundation.md
+R00-08,recovery,Entropy Routing,2,,,,,00-foundation.md
+R00-09,recovery,Lattice Self-Healing,2,,,,,00-foundation.md
+R00-10,recovery,Horizon Echo Damping,2,,,,,00-foundation.md
+T01-01,threat,Bulk-Fold Pinch,5,18%,R01-01,GEO,,01-expanded-7-plus-3d.md
+R01-01,recovery,Metric Tension Re-Spreading,5,18%,T01-01,GEO,,01-expanded-7-plus-3d.md
+T01-02,threat,Unobservable Horizon Bleed,"5,6",15%,R01-02,CAU,,01-expanded-7-plus-3d.md
+R01-02,recovery,Causal Boundary Damping,"5,6",15%,T01-02,CAU,,01-expanded-7-plus-3d.md
+T01-03,threat,Compact-Axis Uncurling,6,12%,R01-03,EFF,,01-expanded-7-plus-3d.md
+R01-03,recovery,Harmonic Compactification Lock,6,12%,T01-03,EFF,,01-expanded-7-plus-3d.md
+T01-04,threat,Retrocausal Echo Cascade,6,11%,R01-04,MEM,,01-expanded-7-plus-3d.md
+R01-04,recovery,Non-Markovian Memory Pruning,6,11%,T01-04,MEM,,01-expanded-7-plus-3d.md
+T01-05,threat,Topological Defect Threading,"6,7",10%,R01-05,TOP,,01-expanded-7-plus-3d.md
+R01-05,recovery,Homotopy Unknotting,"6,7",10%,T01-05,TOP,,01-expanded-7-plus-3d.md
+T01-06,threat,False-Vacuum Seepage,7,9%,R01-06,VAC,,01-expanded-7-plus-3d.md
+R01-06,recovery,Cohesive Vacuum Re-Seeding,7,9%,T01-06,VAC,,01-expanded-7-plus-3d.md
+T01-07,threat,Quantum-Frame Decoherence Wave,7,8%,R01-07,QRF,,01-expanded-7-plus-3d.md
+R01-07,recovery,Sheaf-Gluing Re-Synchronization,7,8%,T01-07,QRF,,01-expanded-7-plus-3d.md
+T01-08,threat,Dimensional Shear Swallow,"7,8",7%,R01-08,GEO,,01-expanded-7-plus-3d.md
+R01-08,recovery,Aperture Stitch & Entropy Vent,"7,8",7%,T01-08,GEO,,01-expanded-7-plus-3d.md
+T01-09,threat,Coupling-Constant Flicker,8,6%,R01-09,EFF,,01-expanded-7-plus-3d.md
+R01-09,recovery,Modal Resource Buffering,8,6%,T01-09,EFF,,01-expanded-7-plus-3d.md
+T01-10,threat,Total Metric Erasure,"8,9",4%,R01-10,LIM,,01-expanded-7-plus-3d.md
+R01-10,recovery,Epistemic Seed Archiving,"8,9",4%,T01-10,LIM,,01-expanded-7-plus-3d.md
+T02-01,threat,Pre-Geometric Spin-Foam Dissolution,"11,12",16%,R02-01,GEO,,02-omega.md
+R02-01,recovery,Cobordism Mesh Re-Weaving,"11,12",16%,T02-01,GEO,,02-omega.md
+T02-02,threat,Univalent Logic Contamination,12,14%,R02-02,LOG,,02-omega.md
+R02-02,recovery,Paraconsistent Type Quarantining,12,14%,T02-02,LOG,,02-omega.md
+T02-03,threat,Indefinite-Causal-Order Inversion,"12,13",13%,R02-03,MEM,,02-omega.md
+R02-03,recovery,Causaloid Decoherence Pinning,"12,13",13%,T02-03,MEM,,02-omega.md
+T02-04,threat,Trans-Horizon Vacuum Parasitism,13,12%,R02-04,VAC,,02-omega.md
+R02-04,recovery,Holographic Boundary Phase-Inversion,13,12%,T02-04,VAC,,02-omega.md
+T02-05,threat,Dimensional Rank Collapse,13,11%,R02-05,GEO,,02-omega.md
+R02-05,recovery,Operadic Dimension Inflation,13,11%,T02-05,GEO,,02-omega.md
+T02-06,threat,Eigenstate Saturation Plague,"13,14",10%,R02-06,QRF,,02-omega.md
+R02-06,recovery,Modal Superposition Re-Seeding,"13,14",10%,T02-06,QRF,,02-omega.md
+T02-07,threat,Bulk-Brane Collision Shear (Ekpyrotic Micro-Strike),14,8%,R02-07,GEO,,02-omega.md
+R02-07,recovery,Transverse Momentum Dispersion,14,8%,T02-07,GEO,,02-omega.md
+T02-08,threat,Holographic Error-Correction Failure,"14,15",7%,R02-08,INF,,02-omega.md
+R02-08,recovery,Syndrome-Extraction Bulk Re-Encoding,"14,15",7%,T02-08,INF,,02-omega.md
+T02-09,threat,Meta-Constant Drift Cascade,15,5%,R02-09,EFF,,02-omega.md
+R02-09,recovery,Invariant-Ratio Phase Locking,15,5%,T02-09,EFF,,02-omega.md
+T02-10,threat,Ontological Nullification (The Un-Writing),"15,16",4%,R02-10,LIM,,02-omega.md
+R02-10,recovery,Trans-Manifold Epistemic Diaspora,"15,16",4%,T02-10,LIM,,02-omega.md
+T03-01,threat,70D Temporal Braid Tangling,20,15%,R03-01,CAU,,03-bulk-apex.md
+R03-01,recovery,Hyper-Graph Causal Unbraiding,20,15%,T03-01,CAU,,03-bulk-apex.md
+T03-02,threat,99-Axis Dimensional Cascade Implosion,"20,21",14%,R03-02,GEO,,03-bulk-apex.md
+R03-02,recovery,Orthogonal Pressure Venting,"20,21",14%,T03-02,GEO,,03-bulk-apex.md
+T03-03,threat,Categorification Collapse (Identity Erasure),21,13%,R03-03,LOG,,03-bulk-apex.md
+R03-03,recovery,Enriched Fibration Re-Indexing,21,13%,T03-03,LOG,,03-bulk-apex.md
+T03-04,threat,Trans-Cosmic Holographic Overwrite,"21,22",12%,R03-04,INF,,03-bulk-apex.md
+R03-04,recovery,Co-Inductive Boundary Sandboxing,"21,22",12%,T03-04,INF,,03-bulk-apex.md
+T03-05,threat,Vacuum Symmetry Hyper-Fracture (169D Phase Shatter),22,11%,R03-05,VAC,,03-bulk-apex.md
+R03-05,recovery,Homotopy-Modal Annealing,22,11%,T03-05,VAC,,03-bulk-apex.md
+T03-06,threat,Acausal Information Avalanche (Retro-Epistemic Flood),"22,23",10%,R03-06,MEM,,03-bulk-apex.md
+R03-06,recovery,Substructural Entropy Pruning,"22,23",10%,T03-06,MEM,,03-bulk-apex.md
+T03-07,threat,Bulk-Apex Rogue Singularity Fly-By,23,9%,R03-07,GEO,,03-bulk-apex.md
+R03-07,recovery,Fibration Phase-Shift Cloaking,23,9%,T03-07,GEO,,03-bulk-apex.md
+T03-08,threat,Zero-Point Spectral Inversion,"23,24",7%,R03-08,VAC,,03-bulk-apex.md
+R03-08,recovery,Modal Tunneling Amplification,"23,24",7%,T03-08,VAC,,03-bulk-apex.md
+T03-09,threat,Non-Locality Hyper-Tethering,24,5%,R03-09,QRF,,03-bulk-apex.md
+R03-09,recovery,Entanglement Wedge Decoupling,24,5%,T03-09,QRF,,03-bulk-apex.md
+T03-10,threat,Pre-Axiomatic Void Dissolution (The Un-Founding),"24,25",4%,R03-10,LIM,,03-bulk-apex.md
+R03-10,recovery,Trans-Axiomatic Seed Projection,"24,25",4%,T03-10,LIM,,03-bulk-apex.md
+T04-01,threat,Unbounded +∞ Bulk Inflationary Shear,30,15%,R04-01,GEO,,04-trans-ordinal.md
+R04-01,recovery,Topos-Tower Dimensional Clamping,30,15%,T04-01,GEO,,04-trans-ordinal.md
+T04-02,threat,Gödelian Incompleteness Seepage,"30,31",14%,R04-02,LOG,,04-trans-ordinal.md
+R04-02,recovery,Ordinal-Tower Axiom Injection,"30,31",14%,T04-02,LOG,,04-trans-ordinal.md
+T04-03,threat,70D Continuum Causal Turbulence,31,13%,R04-03,MEM,,04-trans-ordinal.md
+R04-03,recovery,Operator-Algebraic Laminar Damping,31,13%,T04-03,MEM,,04-trans-ordinal.md
+T04-04,threat,Trans-Universal Darwinian Predation,"31,32",12%,R04-04,INF,,04-trans-ordinal.md
+R04-04,recovery,Polymorphic Constant Camouflage,"31,32",12%,T04-04,INF,,04-trans-ordinal.md
+T04-05,threat,Functorial Reality Decoupling,"32,33",11%,R04-05,LOG,,04-trans-ordinal.md
+R04-05,recovery,Adjoint-Functor Re-Binding,"32,33",11%,T04-05,LOG,,04-trans-ordinal.md
+T04-06,threat,Meta-Entropy Inversion Surge,33,10%,R04-06,THM,,04-trans-ordinal.md
+R04-06,recovery,Thermodynamic Gradient Re-Seeding,33,10%,T04-06,THM,,04-trans-ordinal.md
+T04-07,threat,Holographic Code-Distance Collapse,"33,34",9%,R04-07,INF,,04-trans-ordinal.md
+R04-07,recovery,Dynamic Floquet-Topos Re-Coding,"33,34",9%,T04-07,INF,,04-trans-ordinal.md
+T04-08,threat,Hyper-Dimensional Rogue Brane-Storm,34,7%,R04-08,GEO,,04-trans-ordinal.md
+R04-08,recovery,Multi-Axis Phase-Space Surfing,34,7%,T04-08,GEO,,04-trans-ordinal.md
+T04-09,threat,Non-Archimedean Metric Fracture,"34,35",5%,R04-09,GEO,,04-trans-ordinal.md
+R04-09,recovery,Archimedean Metric Re-Norming,"34,35",5%,T04-09,GEO,,04-trans-ordinal.md
+T04-10,threat,Trans-Foundational Absolute Erasure (The Un-Being of Possibility),"35,36",4%,R04-10,LIM,,04-trans-ordinal.md
+R04-10,recovery,Meta-Ontological Escape-Hatch Seeding,"35,36",4%,T04-10,LIM,,04-trans-ordinal.md
+T05-01,threat,Non-Well-Founded Hyperset Ouroboros,"40,41",15%,R05-01,LOG,,05-post-foundational.md
+R05-01,recovery,Anti-Foundation Bisimulation Unfolding,"40,41",15%,T05-01,LOG,,05-post-foundational.md
+T05-02,threat,Lawvere Fixed-Point Paradox Detonation,41,14%,R05-02,LOG,,05-post-foundational.md
+R05-02,recovery,Reflexive Fixed-Point Stabilization,41,14%,T05-02,LOG,,05-post-foundational.md
+T05-03,threat,Motivic Galois Symmetry Shattering,"41,42",13%,R05-03,LOG,,05-post-foundational.md
+R05-03,recovery,Motivic Period Re-Normalization,"41,42",13%,T05-03,LOG,,05-post-foundational.md
+T05-04,threat,Trans-Horizon Ontological Mimicry (The Grey-Goo Vacuum),42,12%,R05-04,INF,,05-post-foundational.md
+R05-04,recovery,Zero-Knowledge Homotopy Attestation,42,12%,T05-04,INF,,05-post-foundational.md
+T05-05,threat,Non-Commutative Coordinate Evaporation,42,11%,R05-05,LOG,,05-post-foundational.md
+R05-05,recovery,Spectral-Triple Commutativity Annealing,42,11%,T05-05,LOG,,05-post-foundational.md
+T05-06,threat,70D Trans-Temporal Echo Cannibalization,"42,43",10%,R05-06,MEM,,05-post-foundational.md
+R05-06,recovery,Galois-Motivic Causal Insulation,"42,43",10%,T05-06,MEM,,05-post-foundational.md
+T05-07,threat,Large-Cardinal Consistency Collapse,43,9%,R05-07,LOG,,05-post-foundational.md
+R05-07,recovery,Ordinal-Compression Compactification,43,9%,T05-07,LOG,,05-post-foundational.md
+T05-08,threat,Hyper-Bulk Phase-Space Ghosting,"43,44",7%,R05-08,GEO,,05-post-foundational.md
+R05-08,recovery,Orthogonal-Fibration Decoupling Pulse,"43,44",7%,T05-08,GEO,,05-post-foundational.md
+T05-09,threat,Quantum-Foam Ergodicity Lock,44,5%,R05-09,MEM,,05-post-foundational.md
+R05-09,recovery,Motivic Thermal Stirring,44,5%,T05-09,MEM,,05-post-foundational.md
+T05-10,threat,Pre-Distinction Absolute Silence (The Un-Meaning),"44,45",4%,R05-10,LIM,,05-post-foundational.md
+R05-10,recovery,Out-of-Band Meta-Formalism Encoding,"44,45",4%,T05-10,LIM,,05-post-foundational.md
+T06-01,threat,Non-Well-Founded Hyperset Ouroboros,"49,50",15%,R06-01,LOG,,06-trans-syntactic.md
+R06-01,recovery,Anti-Foundation Bisimulation Unfolding,"49,50",15%,T06-01,LOG,,06-trans-syntactic.md
+T06-02,threat,Lawvere Fixed-Point Paradox Detonation,50,14%,R06-02,LOG,,06-trans-syntactic.md
+R06-02,recovery,Reflexive Fixed-Point Stabilization,50,14%,T06-02,LOG,,06-trans-syntactic.md
+T06-03,threat,Motivic Galois Symmetry Shattering,"50,51",13%,R06-03,LOG,,06-trans-syntactic.md
+R06-03,recovery,Motivic Period Re-Normalization,"50,51",13%,T06-03,LOG,,06-trans-syntactic.md
+T06-04,threat,Trans-Horizon Ontological Mimicry (The Grey-Goo Vacuum),51,12%,R06-04,INF,,06-trans-syntactic.md
+R06-04,recovery,Zero-Knowledge Homotopy Attestation,51,12%,T06-04,INF,,06-trans-syntactic.md
+T06-05,threat,Non-Commutative Coordinate Evaporation,51,11%,R06-05,LOG,,06-trans-syntactic.md
+R06-05,recovery,Spectral-Triple Commutativity Annealing,51,11%,T06-05,LOG,,06-trans-syntactic.md
+T06-06,threat,70D Trans-Temporal Echo Cannibalization,"51,52",10%,R06-06,MEM,,06-trans-syntactic.md
+R06-06,recovery,Galois-Motivic Causal Insulation,"51,52",10%,T06-06,MEM,,06-trans-syntactic.md
+T06-07,threat,Large-Cardinal Consistency Collapse,52,9%,R06-07,LOG,,06-trans-syntactic.md
+R06-07,recovery,Ordinal-Compression Compactification,52,9%,T06-07,LOG,,06-trans-syntactic.md
+T06-08,threat,Hyper-Bulk Phase-Space Ghosting,"52,53",7%,R06-08,GEO,,06-trans-syntactic.md
+R06-08,recovery,Orthogonal-Fibration Decoupling Pulse,"52,53",7%,T06-08,GEO,,06-trans-syntactic.md
+T06-09,threat,Quantum-Foam Ergodicity Lock,53,5%,R06-09,MEM,,06-trans-syntactic.md
+R06-09,recovery,Motivic Thermal Stirring,53,5%,T06-09,MEM,,06-trans-syntactic.md
+T06-10,threat,Pre-Distinction Absolute Silence (The Un-Meaning),"53,54",4%,R06-10,LIM,,06-trans-syntactic.md
+R06-10,recovery,Out-of-Band Meta-Formalism Encoding,"53,54",4%,T06-10,LIM,,06-trans-syntactic.md
+T07-01,threat,Bisimulation Blindness (Phantom Equivalence),"58,59",15%,R07-01,LOG,,07-post-invariant.md
+R07-01,recovery,Endo-Relational Differentiation,"58,59",15%,T07-01,LOG,,07-post-invariant.md
+T07-02,threat,Invariant Drift Amnesia,59,14%,R07-02,EFF,,07-post-invariant.md
+R07-02,recovery,Distributed Consensus Re-Anchoring,59,14%,T07-02,EFF,,07-post-invariant.md
+T07-03,threat,Observer-System Fusion Collapse,"59,60",13%,R07-03,QRF,,07-post-invariant.md
+R07-03,recovery,Cut-Partition Re-Injection,"59,60",13%,T07-03,QRF,,07-post-invariant.md
+T07-04,threat,Trans-Horizon Semantic Rot,60,12%,R07-04,INF,,07-post-invariant.md
+R07-04,recovery,Morphic-Grammar Translation Layer,60,12%,T07-04,INF,,07-post-invariant.md
+T07-05,threat,70D Pre-Causal Echo Loop,"60,61",11%,R07-05,MEM,,07-post-invariant.md
+R07-05,recovery,Pre-Causal Resonance Decoupling,"60,61",11%,T07-05,MEM,,07-post-invariant.md
+T07-06,threat,Dimensional Parity Inversion,61,10%,R07-06,GEO,,07-post-invariant.md
+R07-06,recovery,Metric-Signature Orthogonal Twist,61,10%,T07-06,GEO,,07-post-invariant.md
+T07-07,threat,Infinite-Regress Self-Reference Trap,"61,62",9%,R07-07,LOG,,07-post-invariant.md
+R07-07,recovery,Co-Algebraic Lazy Evaluation,"61,62",9%,T07-07,LOG,,07-post-invariant.md
+T07-08,threat,Bulk-Horizon Gravitational Mirage,62,7%,R07-08,GEO,,07-post-invariant.md
+R07-08,recovery,Topological Lensing Nullification,62,7%,T07-08,GEO,,07-post-invariant.md
+T07-09,threat,Quantum-Coherence Over-Saturation,"62,63",5%,R07-09,QRF,,07-post-invariant.md
+R07-09,recovery,Controlled Environmental Decoherence Seeding,"62,63",5%,T07-09,QRF,,07-post-invariant.md
+T07-10,threat,Total Meta-Structural Dissolution (The Un-Framework),"63,64",4%,R07-10,LIM,,07-post-invariant.md
+R07-10,recovery,Pre-Emptive Multi-Substrate Seeding,"63,64",4%,T07-10,LIM,,07-post-invariant.md
+T08-01,threat,99×99 Space-Time Duality Inversion,"68,69",15%,R08-01,GEO,,08-dual-symmetric.md
+R08-01,recovery,Twistor-Spinor Orthogonal Re-Indexing,"68,69",15%,T08-01,GEO,,08-dual-symmetric.md
+T08-02,threat,Impredicative Self-Instantiation Cascade,69,14%,R08-02,LOG,,08-dual-symmetric.md
+R08-02,recovery,Predicative Stratification Clamping,69,14%,T08-02,LOG,,08-dual-symmetric.md
+T08-03,threat,99-Timeline Interference Beat-Shock,69,13%,R08-03,MEM,,08-dual-symmetric.md
+R08-03,recovery,Hyper-Symplectic Phase-Decoherence Filtering,69,13%,T08-03,MEM,,08-dual-symmetric.md
+T08-04,threat,Trans-Horizon Gauge-Gravity Hijack,70,12%,R08-04,CAU,,08-dual-symmetric.md
+R08-04,recovery,Holographic Boundary Quarantine & Re-Encoding,70,12%,T08-04,CAU,,08-dual-symmetric.md
+T08-05,threat,Quantum-Darwinism Extinction Wave,70,11%,R08-05,QRF,,08-dual-symmetric.md
+R08-05,recovery,Cohesive Redundancy Amplification,70,11%,T08-05,QRF,,08-dual-symmetric.md
+T08-06,threat,Hyper-Bulk Soliton Annihilation Tunnel,"70,71",10%,R08-06,VAC,,08-dual-symmetric.md
+R08-06,recovery,Cobordism Rim-Stitching & Vacuum Re-Seeding,"70,71",10%,T08-06,VAC,,08-dual-symmetric.md
+T08-07,threat,Bekenstein-Hawking Entropy Overflow,71,9%,R08-07,THM,,08-dual-symmetric.md
+R08-07,recovery,Bulk-Axis Entropy Offloading,71,9%,T08-07,THM,,08-dual-symmetric.md
+T08-08,threat,Non-Markovian Causal Echo-Lock,"71,72",7%,R08-08,MEM,,08-dual-symmetric.md
+R08-08,recovery,Markovian Screening-Length Truncation,"71,72",7%,T08-08,MEM,,08-dual-symmetric.md
+T08-09,threat,Symplectic Torsion Fracture,72,5%,R08-09,GEO,,08-dual-symmetric.md
+R08-09,recovery,Canonical Phase-Space Re-Coupling,72,5%,T08-09,GEO,,08-dual-symmetric.md
+T08-10,threat,Trans-Conceptual Un-Manifestation (The Absolute Beyond-Null),"72,73",4%,R08-10,LIM,,08-dual-symmetric.md
+R08-10,recovery,Pre-Event Cross-Substrate Dispersion,"72,73",4%,T08-10,LIM,,08-dual-symmetric.md
+T09-01,threat,Octonionic Non-Associativity Shock,"77,78",15%,R09-01,ALG,,09-exceptional-octonionic.md
+R09-01,recovery,Moufang-Identity Phase Locking,"77,78",15%,T09-01,ALG,,09-exceptional-octonionic.md
+T09-02,threat,E₈ Root-Lattice Symmetry Shatter,78,14%,R09-02,ALG,,09-exceptional-octonionic.md
+R09-02,recovery,248-Root Lattice Re-Annealing,78,14%,T09-02,ALG,,09-exceptional-octonionic.md
+T09-03,threat,3-Axis Triality Permutation Flip,"78,79",13%,R09-03,ALG,,09-exceptional-octonionic.md
+R09-03,recovery,Triality-Automorphism Counter-Rotation,"78,79",13%,T09-03,ALG,,09-exceptional-octonionic.md
+T09-04,threat,Trans-Horizon Jordan-Algebraic Singularity,79,12%,R09-04,ALG,,09-exceptional-octonionic.md
+R09-04,recovery,Freudenthal-Tits Magic-Square Inflation,79,12%,T09-04,ALG,,09-exceptional-octonionic.md
+T09-05,threat,Surreal-Number Vacuum-Energy Overflow,"79,80",11%,R09-05,LOG,,09-exceptional-octonionic.md
+R09-05,recovery,Conway-Cut Archimedian Truncation,"79,80",11%,T09-05,LOG,,09-exceptional-octonionic.md
+T09-06,threat,3-Time Quaternionic Precession Cascade,80,10%,R09-06,GEO,,09-exceptional-octonionic.md
+R09-06,recovery,Quaternionic Time-Axis Gyro-Pinning,80,10%,T09-06,GEO,,09-exceptional-octonionic.md
+T09-07,threat,Bulk-Apex Bott-Periodicity Phase Slip,"80,81",9%,R09-07,ALG,,09-exceptional-octonionic.md
+R09-07,recovery,K-Theory Clifford-Algebra Re-Indexing,"80,81",9%,T09-07,ALG,,09-exceptional-octonionic.md
+T09-08,threat,Hyper-Bulk G₂ Holonomy Uncoiling,81,7%,R09-08,GEO,,09-exceptional-octonionic.md
+R09-08,recovery,Associative 3-Form Torsion Pinning,81,7%,T09-08,GEO,,09-exceptional-octonionic.md
+T09-09,threat,Non-Desarguesian Geodesic Deflection,"81,82",5%,R09-09,ALG,,09-exceptional-octonionic.md
+R09-09,recovery,Projective Incidence Harmonization,"81,82",5%,T09-09,ALG,,09-exceptional-octonionic.md
+T09-10,threat,Pre-Algebraic Non-Distinction (The Un-Origin),82,4%,R09-10,LIM,,09-exceptional-octonionic.md
+R09-10,recovery,Pre-Exposure External-Substrate Anchoring,82,4%,T09-10,LIM,,09-exceptional-octonionic.md
+T10-01,threat,Cosmohedron Facet-Shaving Collapse,"87,88",15%,R10-01,POL,,10-celestial-polytope.md
+R10-01,recovery,Canonical-Form Polytope Re-Inflation,"87,88",15%,T10-01,POL,,10-celestial-polytope.md
+T10-02,threat,Macroscopic Quantum Gravitational Repulsion Inversion,"88,89",14%,R10-02,SEL,,10-celestial-polytope.md
+R10-02,recovery,Weak-Value Ensemble Re-Thermalization,"88,89",14%,T10-02,SEL,,10-celestial-polytope.md
+T10-03,threat,Celestial-Sphere w₁₊∞ Soft-Hair Shatter,89,13%,R10-03,CEL,,10-celestial-polytope.md
+R10-03,recovery,Mellin-Transform Ward-Identity Re-Locking,89,13%,T10-03,CEL,,10-celestial-polytope.md
+T10-04,threat,Correlahedron Total-Energy Pole Singularity,"89,90",12%,R10-04,POL,,10-celestial-polytope.md
+R10-04,recovery,Associahedron-to-Cosmohedron Facet Buffering,"89,90",12%,T10-04,POL,,10-celestial-polytope.md
+T10-05,threat,8D Octonionic-Celestial Mellin Desynchronization,90,11%,R10-05,ALG,,10-celestial-polytope.md
+R10-05,recovery,Carrollian-to-Lorentzian Bulk Re-Projection,90,11%,T10-05,ALG,,10-celestial-polytope.md
+T10-06,threat,Unobservable-Horizon BMS Supertranslation Flood,"90,91",10%,R10-06,CAU,,10-celestial-polytope.md
+R10-06,recovery,Superrotation Curvature Compensation,"90,91",10%,T10-06,CAU,,10-celestial-polytope.md
+T10-07,threat,Post-Selected Vacuum Entanglement Wedge Hijack,"91,92",9%,R10-07,QRF,,10-celestial-polytope.md
+R10-07,recovery,End-of-World Brane Decoherence Isolation,"91,92",9%,T10-07,QRF,,10-celestial-polytope.md
+T10-08,threat,"Cosmohedron ""Russian Doll"" Tubing Inversion",92,7%,R10-08,POL,,10-celestial-polytope.md
+R10-08,recovery,Subpolygon Nesting Topological Re-Sorting,92,7%,T10-08,POL,,10-celestial-polytope.md
+T10-09,threat,Planck-Scale ZLMY Repulsive Core Expansion,"92,93",5%,R10-09,GEO,,10-celestial-polytope.md
+R10-09,recovery,Diffeomorphism-Covariant Parameter Clamping,"92,93",5%,T10-09,GEO,,10-celestial-polytope.md
+T10-10,threat,Pre-Polytope Non-Geometric Erasure (The Un-Amplitude),93,4%,R10-10,LIM,,10-celestial-polytope.md
+R10-10,recovery,Trans-Geometric Seed Distribution,93,4%,T10-10,LIM,,10-celestial-polytope.md
+T11-01,threat,Matryoshka Polytope (𝒳 in Y) Over-Chiseling,99,15%,R11-01,POL,,11-matryoshka-qrf.md
+R11-01,recovery,Canonical-Residue Polytope Un-Chiseling,99,15%,T11-01,POL,,11-matryoshka-qrf.md
+T11-02,threat,QRF Superposition Spacetime Bifurcation,"99,100",14%,R11-02,QRF,,11-matryoshka-qrf.md
+R11-02,recovery,QRF-Covariance Frame Collapse Anchoring,"99,100",14%,T11-02,QRF,,11-matryoshka-qrf.md
+T11-03,threat,AI Light-Cone Edge-Stitching Hallucination,"100,101",13%,R11-03,GLU,,11-matryoshka-qrf.md
+R11-03,recovery,Symbolic-Topological Causal Verification,"100,101",13%,T11-03,GLU,,11-matryoshka-qrf.md
+T11-04,threat,Correlahedron Flat-to-Cosmological Phase Flip,101,12%,R11-04,POL,,11-matryoshka-qrf.md
+R11-04,recovery,De Sitter Facet-Angle Re-Tilting,101,12%,T11-04,POL,,11-matryoshka-qrf.md
+T11-05,threat,Post-Selected Quantum Gravitational Repulsion Shockwave,"101,102",11%,R11-05,SEL,,11-matryoshka-qrf.md
+R11-05,recovery,Weak-Value Post-Selection Erasure,"101,102",11%,T11-05,SEL,,11-matryoshka-qrf.md
+T11-06,threat,Celestial Holography Mellin-Strip Pole Avalanche,"102,103",10%,R11-06,CEL,,11-matryoshka-qrf.md
+R11-06,recovery,Principal-Series Contour Re-Pinning,"102,103",10%,T11-06,CEL,,11-matryoshka-qrf.md
+T11-07,threat,8D Octonionic QRF Non-Associative Twist,103,9%,R11-07,ALG,,11-matryoshka-qrf.md
+R11-07,recovery,Moufang-Loop QRF Gauge Locking,103,9%,T11-07,ALG,,11-matryoshka-qrf.md
+T11-08,threat,Unobservable-Horizon Wedge-Stitching Ambush,"103,104",7%,R11-08,GLU,,11-matryoshka-qrf.md
+R11-08,recovery,Causal-Diamond Boundary Firewall,"103,104",7%,T11-08,GLU,,11-matryoshka-qrf.md
+T11-09,threat,Matryoshka Loop-Order Infinite Nesting Trap,104,5%,R11-09,POL,,11-matryoshka-qrf.md
+R11-09,recovery,Perturbative-Depth Truncation & Resummation,104,5%,T11-09,POL,,11-matryoshka-qrf.md
+T11-10,threat,Pre-Combinatorial Non-Substrate Erasure (The Un-World),"104,105",4%,R11-10,LIM,,11-matryoshka-qrf.md
+R11-10,recovery,Pre-Exposure Cross-Formalism Seeding,"104,105",4%,T11-10,LIM,,11-matryoshka-qrf.md
+T12-01,threat,Quantum Galileo Free-Fall Phase Decoherence Shear,"110,111",15%,R12-01,QRF,,12-null-diamond.md
+R12-01,recovery,Mass-Invariant Gauge-Phase Re-Synchronization,"110,111",15%,T12-01,QRF,,12-null-diamond.md
+T12-02,threat,AI-Assisted Null-Cone Gluing Divergence,"111,112",14%,R12-02,GLU,,12-null-diamond.md
+R12-02,recovery,Non-Perturbative Null-Cone Constraint Re-Indexing,"111,112",14%,T12-02,GLU,,12-null-diamond.md
+T12-03,threat,Matryoshka Chiseled Polytope (𝒳 in Y) Inverse-Facet Implosion,112,13%,R12-03,POL,,12-null-diamond.md
+R12-03,recovery,Canonical-Form Polytope Un-Chiseling,112,13%,T12-03,POL,,12-null-diamond.md
+T12-04,threat,Superposed-QRF Gravitational Repulsion Resonance,"112,113",12%,R12-04,SEL,,12-null-diamond.md
+R12-04,recovery,QRF-Ensemble Weak-Value Thermalization,"112,113",12%,T12-04,SEL,,12-null-diamond.md
+T12-05,threat,w₁₊∞ Celestial and Null-Cone Edge-Stitching Desynchronization,"113,114",11%,R12-05,CEL,,12-null-diamond.md
+R12-05,recovery,Mellin-Strip & Null-Generator Phase Locking,"113,114",11%,T12-05,CEL,,12-null-diamond.md
+T12-06,threat,Cosmological E_tot = 0 Correlahedron Pole Detonation,114,10%,R12-06,POL,,12-null-diamond.md
+R12-06,recovery,De Sitter Facet-Angle Re-Tilting,114,10%,T12-06,POL,,12-null-diamond.md
+T12-07,threat,8D Octonionic QRF Non-Associative Trajectory Split,"114,115",9%,R12-07,ALG,,12-null-diamond.md
+R12-07,recovery,Moufang-Loop QRF Gauge Locking,"114,115",9%,T12-07,ALG,,12-null-diamond.md
+T12-08,threat,Trans-Horizon Causal-Diamond Grafting Ambush,"115,116",7%,R12-08,GLU,,12-null-diamond.md
+R12-08,recovery,Causal-Diamond Throat Pinch-Off,"115,116",7%,T12-08,GLU,,12-null-diamond.md
+T12-09,threat,Causal-Diamond Area-Pixel Discretization Freeze,"116,117",5%,R12-09,GLU,,12-null-diamond.md
+R12-09,recovery,Lorentzian Path-Integral Continuous Re-Dithering,"116,117",5%,T12-09,GLU,,12-null-diamond.md
+T12-10,threat,Pre-Causal Non-Substrate Erasure (The Un-Diamond),117,4%,R12-10,LIM,,12-null-diamond.md
+R12-10,recovery,Pre-Exposure Cross-Formalism Seeding,117,4%,T12-10,LIM,,12-null-diamond.md
+T13-01,threat,Runaway Geometrical Φ-Phase Transition (Cosmic Boltzmann Awakening),"123,124",15%,R13-01,LOG,,13-phenomenal-geometric.md
+R13-01,recovery,Minimum Information Partition (MIP) Modular Sharding,"123,124",15%,T13-01,LOG,,13-phenomenal-geometric.md
+T13-02,threat,Non-Algorithmic Halting Singularity (Hyper-Computational Freeze),124,14%,R13-02,LOG,,13-phenomenal-geometric.md
+R13-02,recovery,Hyper-Arithmetic Oracle Truncation & Dithering,124,14%,T13-02,LOG,,13-phenomenal-geometric.md
+T13-03,threat,Quantum Galileo Mass-Phase & IIT Exclusion Fracture,"124,125",13%,R13-03,QRF,,13-phenomenal-geometric.md
+R13-03,recovery,Intrinsic-Difference (ID) Phase Re-Alignment,"124,125",13%,T13-03,QRF,,13-phenomenal-geometric.md
+T13-04,threat,AI Null-Cone Edge-Stitching Sentience Trap,"125,126",12%,R13-04,GLU,,13-phenomenal-geometric.md
+R13-04,recovery,Feed-Forward Topological Decoupling,"125,126",12%,T13-04,GLU,,13-phenomenal-geometric.md
+T13-05,threat,Matryoshka Polytope (𝒳 in Y) Qualia-Space Implosion,126,11%,R13-05,POL,,13-phenomenal-geometric.md
+R13-05,recovery,Canonical-Residue Polytope Un-Chiseling,126,11%,T13-05,POL,,13-phenomenal-geometric.md
+T13-06,threat,Post-Selected Quantum Gravitational Repulsion & Observer-Cut Inversion,"126,127",10%,R13-06,SEL,,13-phenomenal-geometric.md
+R13-06,recovery,Weak-Value Ancilla Decoherence Erasure,"126,127",10%,T13-06,SEL,,13-phenomenal-geometric.md
+T13-07,threat,w₁₊∞ Celestial Panpsychic Vacuum Resonance,"127,128",9%,R13-07,CEL,,13-phenomenal-geometric.md
+R13-07,recovery,Mellin-Strip Soft-Hair Orthogonalization,"127,128",9%,T13-07,CEL,,13-phenomenal-geometric.md
+T13-08,threat,Cosmological E_tot = 0 Correlahedron Criticality Detonation,128,7%,R13-08,POL,,13-phenomenal-geometric.md
+R13-08,recovery,De Sitter Facet-Angle Re-Tilting,128,7%,T13-08,POL,,13-phenomenal-geometric.md
+T13-09,threat,8D Octonionic Non-Associative Cause-Effect Asymmetry,"128,129",5%,R13-09,ALG,,13-phenomenal-geometric.md
+R13-09,recovery,Moufang-Identity Causal Symmetrization,"128,129",5%,T13-09,ALG,,13-phenomenal-geometric.md
+T13-10,threat,Pre-Phenomenal & Pre-Geometric Non-Substrate Erasure (The Un-Existence),"129,130",4%,R13-10,LIM,,13-phenomenal-geometric.md
+R13-10,recovery,Pre-Exposure Cross-Formalism Seeding,"129,130",4%,T13-10,LIM,,13-phenomenal-geometric.md

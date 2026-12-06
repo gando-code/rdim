@@ -8,6 +8,7 @@ The broader portfolio retains high-dimensional, quantum-gravity and cross-substr
 
 | Track | What to read |
 | --- | --- |
+| Complete source inventory | [140 threat and 140 recovery entries](frontier/source-catalog/README.md), starting with 7+3D |
 | Ten higher-dimensional threat and recovery pairs | [Frontier register](frontier/README.md) and [full specifications](frontier/SPECIFICATIONS.md) |
 | Zayin diagnostic architecture | [Interfaces, gate rules, and 120-day sprint](frontier/DIAGNOSTICS.md) |
 | Forecasting and reachability | [Likelihood limits and ten reviewer questions](frontier/QUESTIONS_AND_RISK.md) |
@@ -16,6 +17,7 @@ The broader portfolio retains high-dimensional, quantum-gravity and cross-substr
 The frontier catalog ranks research priority. Empirical cosmic rates remain unidentified. The ten exact diagnostics exercise one baseline, one mutation and one stipulated recovery or abstention per case. They do not substantiate physical cosmic detections. A verified causal limit can yield abstention or a continuity plan.
 
 ```sh
+python3 frontier/source-catalog/check_catalog.py
 python3 frontier/zayin_diag.py | diff -u frontier/zayin_results.json -
 ```
 
