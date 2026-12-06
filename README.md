@@ -141,3 +141,5 @@ python3 -m research.capsule /tmp/rdim-replay.tar.gz
 The capsule packages the committed tree, a SHA-256 manifest, and reproduction commands. The downloadable Actions artifact carries build provenance for the capsule; the attestation does not certify scientific claims.
 
 The [collaboration pilots](research/COLLABORATION.md) cover blinded scoring, portable failure exchange, data-local replication, citation-to-claim routing, and recovery drills.
+
+[Release-triggered pitch preparation](research/RELEASE_OUTREACH.md) creates a review packet when a stable release publishes a marked result with an evidence asset.

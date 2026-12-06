@@ -1,0 +1,42 @@
+name: Rdim release pitch preparation
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: ["research/outreach.py", "tests/test_outreach.py", ".github/workflows/outreach.yml"]
+  pull_request:
+    paths: ["research/outreach.py", "tests/test_outreach.py", ".github/workflows/outreach.yml"]
+
+permissions:
+  contents: read
+concurrency:
+  group: rdim-outreach-${{ github.event.release.id || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify release rules
+        run: python3 -m unittest discover -s tests -p test_outreach.py
+      - name: Prepare pitches for a qualifying release
+        shell: bash
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/rdim-releases.json"
+          python3 -m research.outreach "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/rdim-releases.json" "$RUNNER_TEMP/rdim-pitches" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Upload the review-only pitch packet
+        if: github.event_name == 'release'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: rdim-review-only-pitches
+          path: ${{ runner.temp }}/rdim-pitches/
+          overwrite: true
+          if-no-files-found: ignore
