@@ -55,6 +55,16 @@ def check_doi(identifier, source_files):
     return {"kind": "doi", "id": identifier, "sources": sorted(source_files), **result}
 
 
+def arxiv_abstract_version(identifier):
+    url = "https://arxiv.org/abs/" + urllib.parse.quote(identifier, safe="/")
+    page = fetch(url).decode()
+    canonical = re.search(r'<meta\s+property="og:url"\s+content="([^"]+)"', page)
+    match = ARXIV.fullmatch(canonical[1]) if canonical else None
+    if match is None or match[1] != identifier or not match[2]:
+        raise ValueError("arXiv abstract has no matching version metadata")
+    return match[2], None, "arxiv_abstract"
+
+
 def check_arxiv(refs):
     if not refs:
         return []
@@ -68,19 +78,28 @@ def check_arxiv(refs):
             matched = ARXIV.search(link.replace("http:", "https:"))
             if matched:
                 identifier, version = matched.groups()
-                records[identifier] = (version or "", entry.findtext("a:updated", namespaces=ATOM))
+                records[identifier] = (version or "", entry.findtext("a:updated", namespaces=ATOM), "arxiv_atom")
         error = None
     except (OSError, ET.ParseError) as exc:
         records, error = {}, str(exc)
+    fallback_errors = {}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        missing = {identifier: pool.submit(arxiv_abstract_version, identifier)
+                   for identifier in identifiers if not records.get(identifier, ("",))[0]}
+        for identifier, result in missing.items():
+            try:
+                records[identifier] = result.result()
+            except (OSError, ValueError) as exc:
+                fallback_errors[identifier] = str(exc)
     output = []
     for reference, source_files in sorted(refs.items()):
         base = re.sub(r"v\d+$", "", reference)
-        latest, updated = records.get(base, ("", None))
+        latest, updated, provider = records.get(base, ("", None, None))
         pinned = reference[len(base):]
-        status = "review" if updated and pinned and pinned != latest else "resolved" if updated else "unverified"
+        status = "review" if latest and pinned and pinned != latest else "resolved" if latest else "unverified"
         output.append({"kind": "arxiv", "id": reference, "sources": sorted(source_files),
                        "status": status, "latest_version": latest or None, "updated": updated,
-                       "detail": error if not updated else None})
+                       "provider": provider, "detail": fallback_errors.get(base, error) if not latest else None})
     return output
 
 
