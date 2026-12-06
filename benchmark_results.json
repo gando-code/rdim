@@ -1,0 +1,24 @@
+{
+  "alerts": {
+    "coherent": {
+      "mean": 300,
+      "median": 300
+    },
+    "null": {
+      "mean": 2,
+      "median": 3
+    },
+    "one_sensor": {
+      "mean": 300,
+      "median": 26
+    }
+  },
+  "seed": 20261205,
+  "thresholds": {
+    "mean": 0.4742415806233145,
+    "median": 0.5437514403408725
+  },
+  "training_windows": 200,
+  "windows_per_scenario": 300,
+  "zero_of_300_one_sided_95pct_upper": 0.00993608194445772
+}
