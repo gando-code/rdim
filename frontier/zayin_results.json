@@ -1,0 +1,129 @@
+{
+  "cases": {
+    "Z01": {
+      "baseline_verified": true,
+      "details": {
+        "fault_residual": "4",
+        "scalar": "2"
+      },
+      "fixture": "compact_clock_packet",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z02": {
+      "baseline_verified": true,
+      "details": {
+        "invalid_reflection": "5/4",
+        "reference_reflection": "1/4",
+        "reference_unreflected_energy": 15
+      },
+      "fixture": "passive_boundary_echo",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z03": {
+      "baseline_verified": true,
+      "details": {
+        "fault_mode_squared": -1,
+        "reference_mode_squared": 2
+      },
+      "fixture": "restoring_stiffness",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z04": {
+      "baseline_verified": true,
+      "details": {
+        "boundary_term": "1",
+        "omitted_term_residual": "1"
+      },
+      "fixture": "finite_mellin_window",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z05": {
+      "baseline_verified": true,
+      "details": {
+        "fault_residue": "-2",
+        "reference_residue": "2"
+      },
+      "fixture": "pole_residue",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z06": {
+      "baseline_verified": true,
+      "details": {
+        "facet_violation": "1/4",
+        "restoration_source": "independent reference vertex"
+      },
+      "fixture": "nested_facets",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z07": {
+      "baseline_verified": true,
+      "details": {
+        "conditional_impulse": 10,
+        "inclusive_impulse": "-4/5",
+        "incomplete": "unknown"
+      },
+      "fixture": "complete_ensemble",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z08": {
+      "baseline_verified": true,
+      "details": {
+        "left_bracket_sign_basis": [
+          1,
+          7
+        ],
+        "right_bracket_sign_basis": [
+          -1,
+          7
+        ]
+      },
+      "fixture": "octonion_brackets",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z09": {
+      "baseline_verified": true,
+      "details": {
+        "recovered_edges": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "rejected_edges": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "fixture": "causal_overlap",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    },
+    "Z10": {
+      "baseline_verified": true,
+      "details": {
+        "blocked_equal_prior_accuracy_ceiling": "1/2",
+        "blocked_total_variation": "0",
+        "surviving_witness_total_variation": "1"
+      },
+      "fixture": "inaccessible_histories",
+      "mutation_detected": true,
+      "stipulated_recovery_or_abstention": true
+    }
+  },
+  "cosmic_event_likelihood": null,
+  "scope": "exact synthetic fixtures only"
+}

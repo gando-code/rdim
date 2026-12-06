@@ -4,6 +4,21 @@ Rdim is a research-stage effort from Mobility Moves, LLC on **what can be observ
 
 The broader portfolio retains high-dimensional, quantum-gravity and cross-substrate continuity hypotheses. Each claim records its model domain, proposed coupling, observable, confounders, stage and disconfirmation rule. Physical interpretations and laboratory analogues have separate readiness records.
 
+## Start here
+
+| Track | What to read |
+| --- | --- |
+| Ten higher-dimensional threat and recovery pairs | [Frontier register](frontier/README.md) and [full specifications](frontier/SPECIFICATIONS.md) |
+| Zayin diagnostic architecture | [Interfaces, gate rules, and 120-day sprint](frontier/DIAGNOSTICS.md) |
+| Forecasting and reachability | [Likelihood limits and ten reviewer questions](frontier/QUESTIONS_AND_RISK.md) |
+| Sponsor and partner portfolio | [Public portfolio index](portfolio/README.md) and [visual atlas](portfolio/09-visual-atlas.md) |
+
+The frontier catalog ranks research priority. Empirical cosmic rates remain unidentified. The ten exact diagnostics exercise one baseline, one mutation and one stipulated recovery or abstention per case. They do not substantiate physical cosmic detections. A verified causal limit can yield abstention or a continuity plan.
+
+```sh
+python3 frontier/zayin_diag.py | diff -u frontier/zayin_results.json -
+```
+
 ## Status
 
 | Item | Status |

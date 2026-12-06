@@ -1,0 +1,11 @@
+id,priority,mode,field_occurrence_probability,physical_location_for_first_test,recovery_target,proxy_maturity
+Z01,1,conditional_physical,,independent Earth metrology sites,timing and calibrated records,exact_fixture
+Z02,8,conditional_physical,,local or compact-object exterior model,incident waveform estimate,exact_fixture
+Z03,9,conditional_physical,,controlled analogue of a curved patch,stable local modes in analogue,exact_fixture
+Z04,5,analysis_failure,,finite-band retrieval of a model scattering observable,calibrated transform and surface terms,exact_fixture
+Z05,6,analysis_failure,,published positive-geometry graph model,checked residue and analytic domain,exact_fixture
+Z06,3,analysis_failure,,exact nested-polytope model,valid generating geometry,exact_fixture
+Z07,4,analysis_failure,,controlled optical or matter-wave analogue,inclusive and conditional records,exact_fixture
+Z08,7,analysis_failure,,formal algebra and small QRF test systems,frame provenance and lawful transforms,exact_fixture
+Z09,2,analysis_failure,,analytic overlap of flat causal diamonds,verified accessible patch,exact_fixture
+Z10,10,causal_limit,,defined observation domain with finite witnesses,continuity after surviving witness or abstention,exact_fixture
