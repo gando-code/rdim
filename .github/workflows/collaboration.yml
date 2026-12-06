@@ -1,0 +1,46 @@
+name: Rdim collaboration pilots
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "37 18 * * 1"
+permissions:
+  contents: read
+jobs:
+  pilots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Run synthetic pilots
+        run: |
+          mkdir -p reports
+          python3 -m research.citations > reports/citations.json
+          python3 -m research.collaboration pilot reports/collaboration --citations reports/citations.json
+          tar -czf reports/failure-packet.tar.gz -C reports/collaboration/failure-packet .
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: collaboration-pilot
+          path: reports
+          if-no-files-found: error
+  attest:
+    if: github.event_name != 'pull_request'
+    needs: pilots
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: collaboration-pilot
+          path: reports
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: reports/failure-packet.tar.gz

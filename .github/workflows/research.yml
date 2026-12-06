@@ -85,6 +85,7 @@ jobs:
           else
             python3 -m research.citations > reports/citations.json
           fi
+          python3 -m research.collaboration impact reports/citations.json reports/claim-impact.json
           python3 - <<'PY'
           import collections, json, os
           from pathlib import Path
