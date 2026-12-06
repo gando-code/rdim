@@ -1,0 +1,126 @@
+name: Rdim research verification
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+  schedule:
+    - cron: "43 16 * * *"
+    - cron: "11 17 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements-dev.txt
+      - run: make lint
+      - run: python -m research.claims
+      - run: python -m research.invariants
+
+  timing:
+    if: github.event_name != 'pull_request' && github.event.schedule != '11 17 * * 1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run fixed and rotating scenarios
+        run: |
+          mkdir -p reports
+          python3 -m research.timing --rotating-seed "$(date -u +%Y%m%d)" > reports/timing.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads(Path("reports/timing.json").read_text())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              print("## Synthetic scientific screen", file=summary)
+              for method, status in result["scientific_screen"].items():
+                  print(f"- {method}: {status['status']}", file=summary)
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: timing-stress
+          path: reports/timing.json
+          if-no-files-found: error
+
+  audit:
+    if: github.event_name != 'pull_request' && github.event.schedule != '43 16 * * *'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run extended invariants and citation review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p reports
+          python3 -m research.invariants --seed "$(date -u +%Y%m%d)" --examples 2048 > reports/invariants.json
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=research-audit&per_page=20" \
+            --jq '[.artifacts[] | select(.expired == false and .workflow_run.head_branch == "main")][0].workflow_run.id // empty')
+          if [[ -n "$previous" ]] && gh run download "$previous" --name research-audit --dir prior --repo "$GITHUB_REPOSITORY" && [[ -s prior/citations.json ]]; then
+            python3 -m research.citations --previous prior/citations.json > reports/citations.json
+          else
+            python3 -m research.citations > reports/citations.json
+          fi
+          python3 - <<'PY'
+          import collections, json, os
+          from pathlib import Path
+          result = json.loads(Path("reports/citations.json").read_text())
+          counts = collections.Counter(item["status"] for item in result["records"])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              print("## Citation metadata review", file=summary)
+              for status, count in sorted(counts.items()):
+                  print(f"- {status}: {count}", file=summary)
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: research-audit
+          path: reports/
+          if-no-files-found: error
+
+  capsule:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    needs: [review]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m research.capsule dist/rdim-replay.tar.gz
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: dist/rdim-replay.tar.gz
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: replay-capsule
+          path: dist/
+          if-no-files-found: error

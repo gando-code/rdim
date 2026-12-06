@@ -121,3 +121,21 @@ Run the same checks from a Git checkout with Python 3.10 or newer and GNU Make:
 python3 -m pip install -r requirements-dev.txt
 make lint
 ```
+
+## Research verification
+
+The [research verification workflow](.github/workflows/research.yml) adds Python 3.10 and 3.12 checks, source and evidence validation, a file license audit, and invariant checks on proposed changes. The fixed and rotating synthetic timing suites run daily at 16:43 UTC. The extended invariants and citation audit run Mondays at 17:11 UTC. A manual run or push to main runs the complete suite and produces a verifiable replay capsule. [Dependency maintenance](.github/dependabot.yml) proposes weekly updates for Actions and Ruff.
+
+Each timing report records a scientific screen independently of whether the workflow completed. The rotating tests are exploratory and do not consume a blinded acceptance set. The evidence gate covers the structured claim registers, with scientific judgment and approval belonging to reviewers. Citation service failures appear as unverified records. Unversioned arXiv references gain revision tracking after a previous audit is available.
+
+Run the research checks locally from the checkout:
+
+```sh
+python3 -m research.claims
+python3 -m research.invariants --seed 20261205 --examples 2048
+python3 -m research.timing --rotating-seed 20261205
+python3 -m research.citations
+python3 -m research.capsule /tmp/rdim-replay.tar.gz
+```
+
+The capsule packages the committed tree, a SHA-256 manifest, and reproduction commands. The downloadable Actions artifact carries build provenance for the capsule; the attestation does not certify scientific claims.

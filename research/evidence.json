@@ -1,0 +1,12 @@
+[
+  {"case":"Z01","stage":"synthetic","source":"frontier/SPECIFICATIONS.md#Z01","falsifier":"The fitted drift follows a shared reference instead of the modeled source.","recovery_target":"Calibrated local timing measurements"},
+  {"case":"Z02","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z02","falsifier":"The inferred boundary violates the declared passive energy balance.","recovery_target":"Bounded waveform reconstruction"},
+  {"case":"Z03","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z03","falsifier":"The measured mode spectrum disagrees with predicted stable dynamics.","recovery_target":"Stability in a calibrated analogue"},
+  {"case":"Z04","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z04","falsifier":"The apparent anomaly vanishes with the correct finite window term.","recovery_target":"A reconstructed transform with stated support"},
+  {"case":"Z05","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z05","falsifier":"An independently evaluated residue disagrees under the same conventions.","recovery_target":"A verified graph calculation"},
+  {"case":"Z06","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z06","falsifier":"An exact vertex violates a required containing facet.","recovery_target":"Verified nested geometry"},
+  {"case":"Z07","stage":"synthetic","source":"frontier/SPECIFICATIONS.md#Z07","falsifier":"The inclusive calculation does not reproduce the selected-branch effect.","recovery_target":"A complete outcome record"},
+  {"case":"Z08","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z08","falsifier":"The disagreement vanishes under equivalent recorded bracket conventions.","recovery_target":"Auditable algebraic evaluation"},
+  {"case":"Z09","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z09","falsifier":"An independent edge verifier rejects a proposed causal overlap.","recovery_target":"A bounded certified patch"},
+  {"case":"Z10","stage":"formal","source":"frontier/SPECIFICATIONS.md#Z10","falsifier":"An independent accessible witness separates the two histories.","recovery_target":"Reconstruction from a reachable surviving witness"}
+]

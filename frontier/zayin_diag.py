@@ -105,7 +105,7 @@ def complete_ensemble():
     }
 
 
-def octonion_brackets():
+def octonion_product(left, right):
     oriented_cycles = ((1, 2, 3), (1, 4, 5), (1, 7, 6), (2, 4, 6),
                        (2, 5, 7), (3, 4, 7), (3, 6, 5))
     products = {}
@@ -114,19 +114,22 @@ def octonion_brackets():
             products[first, second] = (1, result)
             products[second, first] = (-1, result)
 
-    def multiply(left, right):
-        (left_sign, a), (right_sign, b) = left, right
-        factor = left_sign * right_sign
-        if a == 0 or b == 0:
-            return factor, a or b
-        if a == b:
-            return -factor, 0
-        sign, index = products[a, b]
-        return factor * sign, index
+    (left_sign, a), (right_sign, b) = left, right
+    factor = left_sign * right_sign
+    if a == 0 or b == 0:
+        return factor, a or b
+    if a == b:
+        return -factor, 0
+    sign, index = products[a, b]
+    return factor * sign, index
 
+
+
+def octonion_brackets():
     def compare(i, j, k):
         a, b, c = (1, i), (1, j), (1, k)
-        return multiply(multiply(a, b), c), multiply(a, multiply(b, c))
+        return (octonion_product(octonion_product(a, b), c),
+                octonion_product(a, octonion_product(b, c)))
 
     associative = compare(1, 2, 3)
     left, right = compare(1, 2, 4)
@@ -135,19 +138,20 @@ def octonion_brackets():
     }
 
 
+def is_causal_edge(start, end):
+    t0, x0 = start
+    t1, x1 = end
+    return t1 >= t0 and (t1 - t0)**2 >= (x1 - x0)**2
+
+
 def causal_overlap():
     coordinate = {"A": (0, 0), "B": (1, 1), "C": (2, 0), "D": (1, 2)}
     clean = (("A", "B"), ("B", "C"))
     bad = ("A", "D")
 
     def rejected(edges):
-        invalid = []
-        for start, end in edges:
-            t0, x0 = coordinate[start]
-            t1, x1 = coordinate[end]
-            if t1 < t0 or (t1 - t0)**2 < (x1 - x0)**2:
-                invalid.append((start, end))
-        return invalid
+        return [(start, end) for start, end in edges
+                if not is_causal_edge(coordinate[start], coordinate[end])]
 
     mutated = clean + (bad,)
     faults = rejected(mutated)
@@ -157,14 +161,15 @@ def causal_overlap():
     }
 
 
+def total_variation(a, b):
+    return sum(abs(x - y) for x, y in zip(a, b, strict=True)) / 2
+
+
 def inaccessible_histories():
     visible_a = (Fraction(1, 2), Fraction(1, 2))
     visible_b = (Fraction(1, 2), Fraction(1, 2))
     witness_a = (Fraction(1), Fraction(0))
     witness_b = (Fraction(0), Fraction(1))
-
-    def total_variation(a, b):
-        return sum(abs(x - y) for x, y in zip(a, b, strict=True)) / 2
 
     without_witness = total_variation(visible_a, visible_b)
     with_witness = total_variation(witness_a, witness_b)
